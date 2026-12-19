@@ -21,7 +21,7 @@ Para apoiar a tomada de decisão da diretoria, analisamos uma base de **400 alun
 
 ### 📌 0 — Mind Map dos Dados
 
-![📌 0 — Mind Map dos Dados da FitPulse](images/0.png)
+![📌 0 — Mind Map dos Dados da FitPulse](fitpulse-analise_images/images/0.png)
 
 > **Cuidados metodológicos com a base (4 armadilhas tratadas):** (1) **Brancos legítimos** em `Avaliacao_App` (209 vazios de quem não usa o app) foram ignorados na média — tratá-los como zero derrubaria a nota de 3,92 para 1,87; (2) **Sintoma vs. causa** controlado por estratificação para temperatura, custo de manutenção e `Meses_Permanencia`; (3) **Intuição sobre a equipe** testada isolando o instrutor sobrecarregado (`INS_7`); (4) **Separadores do CSV** (vírgula entre colunas e ponto decimal) importados corretamente como números.
 
