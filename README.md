@@ -21,7 +21,7 @@ Para apoiar a tomada de decisão da diretoria, analisamos uma base de **400 alun
 
 ### 📌 0 — Mind Map dos Dados
 
-![📌 0 — Mind Map dos Dados da FitPulse](fitpulse-analise_images/images/0.png)
+![📌 0 — Mind Map dos Dados da FitPulse](fitpulse-analise_images/0.png)
 
 > **Cuidados metodológicos com a base (4 armadilhas tratadas):** (1) **Brancos legítimos** em `Avaliacao_App` (209 vazios de quem não usa o app) foram ignorados na média — tratá-los como zero derrubaria a nota de 3,92 para 1,87; (2) **Sintoma vs. causa** controlado por estratificação para temperatura, custo de manutenção e `Meses_Permanencia`; (3) **Intuição sobre a equipe** testada isolando o instrutor sobrecarregado (`INS_7`); (4) **Separadores do CSV** (vírgula entre colunas e ponto decimal) importados corretamente como números.
 
@@ -37,7 +37,7 @@ A diretoria trouxe **3 perguntas centrais** e um **Desafio Extra** (escolher uma
 
 **Resposta direta:** A **frequência mensal** é o fator mais forte. Quem faz **até 4 check-ins por mês** cancela **78,6%** das vezes; quem faz **5 ou mais** cancela **28,2%** — quase **3 vezes menos** (2,8×). Esse padrão se mantém dentro de todos os planos, e na faixa intermediária (5 a 8 check-ins), o uso do app reduz o cancelamento de **53,6%** para **23,4%**.
 
-![📌 1 — Taxa de cancelamento por check-ins e por plano](images/1.png)
+![📌 1 — Taxa de cancelamento por check-ins e por plano](fitpulse-analise_images/1.png)
 
 #### Tabela 1.1 — Taxa de cancelamento por faixa de check-ins no mês
 
@@ -66,7 +66,7 @@ A diretoria trouxe **3 perguntas centrais** e um **Desafio Extra** (escolher uma
 
 **Resposta direta:** Em **manutenção corretiva de equipamentos em estado Crítico**. Eles atendem apenas **13,0% dos alunos** (52 alunos), mas consomem **35,5% de todo o gasto mensal de manutenção** (**R$ 75.704,75** de R$ 213.118,74). O custo médio por aluno no estado Crítico é de **R$ 1.455,86** — **4,8× maior** que no equipamento Ok (R$ 301,19) — e ainda entrega a pior satisfação (**2,29** contra 3,81) e o maior cancelamento (**51,9%** contra 36,6%).
 
-![📌 2 — Participação de alunos vs. gasto de manutenção e concentração por unidade](images/2.png)
+![📌 2 — Participação de alunos vs. gasto de manutenção e concentração por unidade](fitpulse-analise_images/2.png)
 
 #### Tabela 2.1 — Custo de manutenção, satisfação e cancelamento por estado do equipamento
 
@@ -96,7 +96,7 @@ A diretoria trouxe **3 perguntas centrais** e um **Desafio Extra** (escolher uma
 
 **Resposta direta:** **Sala lotada no horário de pico** (acompanhada de alto nível de ruído, correlação `r = 0,80`). Quando a lotação atinge **80% a 100%**, a nota média despenca para **2,69**, contra **4,11** quando fica abaixo de 40%. O gargalo acontece à **Noite** (83,4% de lotação média e nota 2,93). Já **temperatura** e **experiência do instrutor** parecem culpadas à primeira vista, mas não explicam a queda na nota quando controladas adequadamente.
 
-![📌 3 — Nota média de satisfação por lotação no pico e por horário](images/3.png)
+![📌 3 — Nota média de satisfação por lotação no pico e por horário](fitpulse-analise_images/3.png)
 
 #### Tabela 3.1 — Lotação, ruído, temperatura, satisfação e cancelamento por horário preferencial
 
@@ -128,7 +128,7 @@ A diretoria trouxe **3 perguntas centrais** e um **Desafio Extra** (escolher uma
 
 Comparando os **52 alunos** com equipamento Crítico com a taxa de cancelamento dos alunos com equipamento Ok dentro da mesma faixa de frequência, estimamos **~6 cancelamentos evitados** (de 27 reais para 20,8 esperados), uma **economia mensal de R$ 60.042,92 em manutenção** e um salto na nota média de **2,29 para 3,81**.
 
-![📌 4 — Estimativa de impacto da troca dos equipamentos críticos](images/4.png)
+![📌 4 — Estimativa de impacto da troca dos equipamentos críticos](fitpulse-analise_images/4.png)
 
 #### Tabela 4.1 — Estimativa de cancelamentos evitados com a troca dos equipamentos críticos
 
